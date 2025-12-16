@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Egysegteszt_TamasGergoGordon", "Egysegteszt_TamasGergoGordon\Egysegteszt_TamasGergoGordon.csproj", "{C1CEA904-8315-4DE7-BE77-602A9BF2F334}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatedArea_Test", "CalculatedArea_Test\CalculatedArea_Test.csproj", "{A667346F-D0B1-4874-89CD-74A20FDE1DCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1CEA904-8315-4DE7-BE77-602A9BF2F334}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1CEA904-8315-4DE7-BE77-602A9BF2F334}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1CEA904-8315-4DE7-BE77-602A9BF2F334}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1CEA904-8315-4DE7-BE77-602A9BF2F334}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A667346F-D0B1-4874-89CD-74A20FDE1DCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A667346F-D0B1-4874-89CD-74A20FDE1DCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A667346F-D0B1-4874-89CD-74A20FDE1DCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A667346F-D0B1-4874-89CD-74A20FDE1DCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F014178-3787-4D36-AC13-1CD0C634D079}
+	EndGlobalSection
+EndGlobal
